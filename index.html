@@ -1,0 +1,831 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aisyah Rizqi Najibah — Portfolio</title>
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%233d3760'/%3E%3Cstop offset='100%25' stop-color='%238b7da8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Ccircle cx='32' cy='32' r='32' fill='url(%23g)'/%3E%3Cellipse cx='32' cy='32' rx='28' ry='28' fill='none' stroke='%23c9a96e' stroke-width='1' opacity='0.5'/%3E%3Ctext x='32' y='43' text-anchor='middle' font-family='Georgia%2C serif' font-size='30' font-style='italic' font-weight='700' fill='%23e0c99a'%3EA%3C/text%3E%3C/svg%3E">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- FLOATING SPARKLES -->
+    <div class="sparkle-layer" id="sparkleLayer"></div>
+
+    <!-- FLOATING FLOWERS -->
+    <div class="flower-layer" id="flowerLayer"></div>
+
+    <!-- CURSOR -->
+    <div class="cursor-dot" id="cursorDot"></div>
+    <div class="cursor-ring" id="cursorRing"></div>
+
+    <!-- NOISE -->
+    <div class="noise"></div>
+
+    <!-- BLOBS -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+    <div class="blob blob-5"></div>
+
+    <!-- ============================
+     NAVBAR
+============================= -->
+    <nav class="navbar" id="navbar">
+        <a href="#home" class="nav-logo">
+            <div class="logo-circle">A</div>
+            <span>ais<em>✦</em></span>
+        </a>
+        <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="nav-actions">
+            <button class="dark-toggle" id="darkToggle">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" /></svg>
+            </button>
+            <a href="#contact" class="hire-btn">Hire me <span>✦</span></a>
+            <button class="hamburger" id="hamburger"><span></span><span></span><span></span></button>
+        </div>
+    </nav>
+
+    <!-- MOBILE MENU -->
+    <div class="mobile-menu" id="mobileMenu">
+        <ul>
+            <li><a href="#home" onclick="closeMobile()">Home</a></li>
+            <li><a href="#about" onclick="closeMobile()">About</a></li>
+            <li><a href="#skills" onclick="closeMobile()">Skills</a></li>
+            <li><a href="#projects" onclick="closeMobile()">Projects</a></li>
+            <li><a href="#certificates" onclick="closeMobile()">Certificates</a></li>
+            <li><a href="#contact" onclick="closeMobile()">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- ============================
+     HERO
+============================= -->
+    <section class="hero" id="home">
+        <div class="hero-ghost-text">PORTFOLIO</div>
+        <div class="hero-inner">
+
+            <div class="hero-left" data-reveal="left">
+                <div class="hero-pill">
+                    <span class="pulse-dot"></span>
+                    FULL STACK DEVELOPER
+                </div>
+                <h1 class="hero-h1">
+                    Frontend?<br>
+                    Backend?<br>
+                    <em>I do both</em><br>
+                    & responsive ✦
+                </h1>
+                <p class="hero-sub">
+                    Software Engineering student passionate about building clean,
+                    responsive, and visually engaging web & mobile experiences.
+                </p>
+                <div class="hero-ctas">
+                    <a href="#projects" class="btn-primary">Explore Work <svg width="14" height="14" viewBox="0 0 24 24"
+                            fill="none" stroke="currentColor" stroke-width="2.5">
+                            <path d="M5 12h14M12 5l7 7-7 7" /></svg></a>
+                    <a href="#contact" class="btn-ghost">Let's Talk</a>
+                </div>
+                <div class="scroll-hint">
+                    <div class="scroll-line"></div>
+                    <span>scroll</span>
+                </div>
+            </div>
+
+            <div class="hero-center" data-reveal="up">
+                <div class="hero-photo-wrap">
+                    <div class="photo-orbit orbit-1"></div>
+                    <div class="photo-orbit orbit-2"></div>
+                    <div class="photo-glow"></div>
+                    <div class="photo-frame">
+                        <img src="assets/image/acha's mine.png" alt="Aisyah Rizqi Najibah" id="heroPhoto">
+                        <div class="photo-fallback"><span>🌸</span>
+                            <p>Add Your Photo</p>
+                        </div>
+                    </div>
+                    <div class="sticker sticker-a">✦ UI Design</div>
+                    <div class="sticker sticker-b">Clean Code ✦</div>
+                    <div class="sticker sticker-c">Indonesia 🌺</div>
+                </div>
+            </div>
+
+            <div class="hero-right" data-reveal="right">
+                <div class="q-card">
+                    <span class="q-label">Stack</span>
+                    <p class="q-val">Laravel · Flutter · Tailwind · React</p>
+                </div>
+                <div class="q-card">
+                    <span class="q-label">Currently Crafting</span>
+                    <p class="q-val">Full-stack apps with sleek UI & smooth UX ✦</p>
+                </div>
+                <div class="q-card">
+                    <span class="q-label">Open to</span>
+                    <p class="q-val">Freelance · Collab · Internship</p>
+                </div>
+                <div class="hero-stats">
+                    <div class="hstat"><strong>8+</strong><span>Projects</span></div>
+                    <div class="hstat-divider"></div>
+                    <div class="hstat"><strong>3yr</strong><span>Learning</span></div>
+                    <div class="hstat-divider"></div>
+                    <div class="hstat"><strong>∞</strong><span>Passion</span></div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TICKER -->
+    <div class="ticker-wrap">
+        <div class="ticker-track">
+            <span>Web Development</span><span>✦</span>
+            <span>Mobile App</span><span>✦</span>
+            <span>UI Design</span><span>✦</span>
+            <span>Laravel</span><span>✦</span>
+            <span>Flutter</span><span>✦</span>
+            <span>Frontend Dev</span><span>✦</span>
+            <span>Clean Code</span><span>✦</span>
+            <span>Responsive Design</span><span>✦</span>
+            <span>Web Development</span><span>✦</span>
+            <span>Mobile App</span><span>✦</span>
+            <span>UI Design</span><span>✦</span>
+            <span>Laravel</span><span>✦</span>
+            <span>Flutter</span><span>✦</span>
+            <span>Frontend Dev</span><span>✦</span>
+            <span>Clean Code</span><span>✦</span>
+            <span>Responsive Design</span><span>✦</span>
+        </div>
+    </div>
+
+    <!-- ============================
+     ABOUT
+============================= -->
+    <div class="section-divider"></div>
+    <section class="about" id="about">
+        <div class="about-ghost">About</div>
+        <div class="about-inner">
+
+            <div class="polaroid-cluster" data-reveal="left">
+                <div class="pol pol-1">
+                    <div class="pol-img">
+                        <img src="assets/image/ais'.jpeg" alt="aisyah" onerror="this.style.display='none'">
+                        <div class="pol-placeholder">📷</div>
+                    </div>
+                    <p>aisyah ✨</p>
+                </div>
+                <div class="pol pol-2">
+                    <div class="pol-img">
+                        <img src="assets/image/art.jpeg" alt="vibes" onerror="this.style.display='none'">
+                        <div class="pol-placeholder">📷</div>
+                    </div>
+                    <p>vibes ~</p>
+                </div>
+            </div>
+
+            <div class="about-text" data-reveal="right">
+                <div class="tag-pill">✦ ABOUT ME ✦</div>
+                <h2 class="about-name"><em>Aisyah</em><br>Rizqi Najibah</h2>
+                <p class="about-bio">
+                    Hello! I'm a <mark>Software Engineering Technology</mark> student,
+                    currently exploring the world of full stack development. I find myself
+                    enjoying the front-end side the most — especially when I can turn simple
+                    ideas into something visually pleasing and easy to use. I love working
+                    with <mark>Flutter, Tailwind, and Bootstrap</mark> to create interfaces that
+                    feel soft, clean, and comfortable. On the back-end, I work with
+                    <mark>PHP, Laravel, and MySQL</mark>.
+                    I'm someone who learns through experimenting, making mistakes, and slowly
+                    improving — and I enjoy working with others, sharing ideas, and growing
+                    together through every project I build.
+                </p>
+                <div class="about-actions">
+                    <a href="#" class="btn-primary cv-trigger">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z" />
+                            <polyline points="14,2 14,8 20,8" /></svg>
+                        View My CV
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ============================
+     SKILLS
+============================= -->
+    <div class="section-divider"></div>
+    <section class="skills" id="skills">
+        <div class="skills-ghost">Skills</div>
+        <div class="skills-inner">
+
+            <div class="section-header" data-reveal="up">
+                <div class="tag-pill">✦ WHAT I BRING ✦</div>
+                <h2 class="section-h2">My <em>Stack</em></h2>
+                <p class="section-sub">The tools & technologies I use to build engaging digital experiences.</p>
+            </div>
+
+            <div class="skills-ticker">
+                <div class="skills-ticker-track">
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Flutter</span>
+                    <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Tailwind CSS</span>
+                    <span>Bootstrap</span><span>Git & GitHub</span><span>Figma</span><span>REST API</span>
+                    <span>TypeScript</span><span>Firebase</span><span>Vercel</span><span>Python</span>
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Flutter</span>
+                    <span>Laravel</span><span>PHP</span><span>MySQL</span><span>Tailwind CSS</span>
+                    <span>Bootstrap</span><span>Git & GitHub</span><span>Figma</span><span>REST API</span>
+                    <span>TypeScript</span><span>Firebase</span><span>Vercel</span><span>Python</span>
+                </div>
+            </div>
+
+            <div class="skill-grid" data-reveal="up">
+                <div class="sk-card">
+                    <div class="sk-head">
+                        <div class="sk-icon">🎨</div><span class="sk-badge">FRONTEND</span>
+                    </div>
+                    <h3>Visual <em>Craft</em></h3>
+                    <ul>
+                        <li><span>HTML5</span><span class="lv adv">Advanced</span></li>
+                        <li><span>CSS3</span><span class="lv adv">Advanced</span></li>
+                        <li><span>JavaScript</span><span class="lv adv">Advanced</span></li>
+                        <li><span>Dart</span><span class="lv adv">Advanced</span></li>
+                        <li><span>Bootstrap</span><span class="lv adv">Advanced</span></li>
+                        <li><span>Flutter</span><span class="lv adv">Advanced</span></li>
+                        <li><span>Tailwind CSS</span><span class="lv conf">Confident</span></li>
+                    </ul>
+                </div>
+                <div class="sk-card">
+                    <div class="sk-head">
+                        <div class="sk-icon">⚙️</div><span class="sk-badge">BACKEND</span>
+                    </div>
+                    <h3>Logic <em>Engine</em></h3>
+                    <ul>
+                        <li><span>Laravel</span><span class="lv adv">Advanced</span></li>
+                        <li><span>PHP</span><span class="lv adv">Advanced</span></li>
+                        <li><span>MySQL</span><span class="lv adv">Advanced</span></li>
+                        <li><span>REST API</span><span class="lv conf">Confident</span></li>
+                        <li><span>Python</span><span class="lv conf">Confident</span></li>
+                        <li><span>CodeIgniter</span><span class="lv conf">Confident</span></li>
+                        <li><span>Firebase</span><span class="lv conf">Confident</span></li>
+                    </ul>
+                </div>
+                <div class="sk-card">
+                    <div class="sk-head">
+                        <div class="sk-icon">🔧</div><span class="sk-badge">TOOLS</span>
+                    </div>
+                    <h3>Power <em>Tools</em></h3>
+                    <div class="tool-pills">
+                        <span>Git & GitHub</span><span>VS Code</span><span>Postman</span>
+                        <span>Vercel</span><span>TypeScript</span><span>Filament</span>
+                        <span>Netlify</span><span>Wordpress</span><span>Figma</span>
+                    </div>
+                </div>
+                <div class="sk-card">
+                    <div class="sk-head">
+                        <div class="sk-icon">💡</div><span class="sk-badge">SOFT SKILLS</span>
+                    </div>
+                    <h3>Human <em>Side</em></h3>
+                    <div class="soft-list">
+                        <div>✦ Analytical Thinking</div>
+                        <div>✦ Team Collaboration</div>
+                        <div>✦ Time Management</div>
+                        <div>✦ Adaptability</div>
+                        <div>✦ Problem Solving</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sk-stats" data-reveal="up">
+                <div class="sk-stat"><strong>15<sup>+</sup></strong><span>Technologies</span></div>
+                <div class="sk-stat"><strong><em>3yr</em></strong><span>Experience</span></div>
+                <div class="sk-stat"><strong>8<sup>+</sup></strong><span>Projects Done</span></div>
+                <div class="sk-stat"><strong><em>∞</em></strong><span>Passion</span></div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ============================
+     PROJECTS — CAROUSEL
+============================= -->
+    <div class="section-divider"></div>
+    <section class="projects" id="projects">
+        <div class="projects-ghost">Work</div>
+        <div class="projects-inner">
+
+            <div class="section-header" data-reveal="up">
+                <div class="tag-pill">✦ MY WORK ✦</div>
+                <h2 class="section-h2">What I've <em>Built</em></h2>
+                <p class="section-sub">A collection of projects — from college assignments to personal builds.</p>
+            </div>
+
+            <div class="proj-filter" data-reveal="up">
+                <button class="pf-btn active" data-filter="all">All</button>
+                <button class="pf-btn" data-filter="web">Web</button>
+                <button class="pf-btn" data-filter="mobile">Mobile</button>
+                <button class="pf-btn" data-filter="fullstack">Full Stack</button>
+            </div>
+
+            <!-- SOURCE CARDS (hidden, carousel reads from here) -->
+            <div style="display:none" id="projSource">
+                <div class="proj-card" data-cat="fullstack">
+                    <div class="proj-img">
+                        <img src="https://aisyah-rizqi-najibah03.vercel.app/assets/img/project/foodstore3.jpg"
+                            alt="Food Store" onerror="this.parentElement.classList.add('img-err')">
+                        <span class="proj-num">01</span>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-tags"><span>Laravel</span><span>Bootstrap</span><span>MySQL</span></div>
+                        <h3>Food-Store</h3>
+                        <p>Online food ordering website — users can view menus, order food, and make payments digitally.
+                            Built for both customers and store managers.</p>
+                        <div class="proj-links"><a href="https://github.com/aisyahrizqi/food-store.git"
+                                target="_blank">GitHub ↗</a><span class="proj-type">Full Stack</span></div>
+                    </div>
+                </div>
+                <div class="proj-card" data-cat="web">
+                    <div class="proj-img">
+                        <img src="assets/image/omg.png" alt="OMG" onerror="this.parentElement.classList.add('img-err')">
+                        <div class="proj-overlay"><a href="https://oh-my-glam.vercel.app" class="proj-link"
+                                target="_blank">Live Demo ↗</a></div>
+                        <span class="proj-num">02</span>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+                        <h3>Oh My Glam</h3>
+                        <p>A luxury beauty brand landing page for OMG — Oh My Glow. Features full product showcase,
+                            dark/light mode, scroll animations, and responsive design.</p>
+                        <div class="proj-links"><a href="https://github.com/aisrizna183" target="_blank">GitHub
+                                ↗</a><span class="proj-type">Web</span></div>
+                    </div>
+                </div>
+                <div class="proj-card" data-cat="mobile">
+                    <div class="proj-img">
+                        <img src="https://aisyah-rizqi-najibah03.vercel.app/assets/img/project/ticketing23.jpg"
+                            alt="Ticketing App" onerror="this.parentElement.classList.add('img-err')">
+                        <span class="proj-num">03</span>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-tags"><span>Flutter</span><span>Dart</span><span>BLoC</span></div>
+                        <h3>Ticketing App</h3>
+                        <p>Seamless ticket booking experience with real-time updates and easy navigation — built with
+                            Flutter and BLoC state management.</p>
+                        <div class="proj-links"><a href="https://github.com/aisyahrizqi/Ticketing.git"
+                                target="_blank">GitHub ↗</a><span class="proj-type">Mobile</span></div>
+                    </div>
+                </div>
+                <div class="proj-card" data-cat="mobile">
+                    <div class="proj-img">
+                        <img src="https://aisyah-rizqi-najibah03.vercel.app/assets/img/project/pedulipohon2.jpg"
+                            alt="Peduli Pohon" onerror="this.parentElement.classList.add('img-err')">
+                        <span class="proj-num">04</span>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-tags"><span>Flutter</span><span>Dart</span><span>Firebase</span></div>
+                        <h3>Peduli Pohon App</h3>
+                        <p>A nature-focused mobile app UI designed to help users explore, learn about, and adopt trees
+                            through an engaging eco-friendly interface.</p>
+                        <div class="proj-links"><a href="#" target="_blank"></a><span class="proj-type">Mobile</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="proj-card" data-cat="web">
+                    <div class="proj-img">
+                        <img src="assets/image/nourish.png" alt="Nourish"
+                            onerror="this.parentElement.classList.add('img-err')">
+                        <div class="proj-overlay"><a href="https://nourish-nu-eight.vercel.app/" class="proj-link"
+                                target="_blank">Live Demo ↗</a></div>
+                        <span class="proj-num">05</span>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
+                        <h3>Nourish — Healthy Food</h3>
+                        <p>A healthy food & nutrition website featuring curated superfood recommendations, nutrient
+                            breakdowns, and healthy eating tips.</p>
+                        <div class="proj-links"><a href="#" target="_blank"></a><span class="proj-type">Web</span></div>
+                    </div>
+                </div>
+                <div class="proj-card" data-cat="web">
+                    <div class="proj-img">
+                        <img src="https://aisyah-rizqi-najibah03.vercel.app/assets/img/project/sekolah.png"
+                            alt="Website Sekolah" onerror="this.parentElement.classList.add('img-err')">
+                        <span class="proj-num">06</span>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-tags"><span>HTML</span><span>CSS</span><span>Bootstrap</span></div>
+                        <h3>Website Sekolah</h3>
+                        <p>School website UI — a clean, responsive static page that presents school information clearly.
+                            Focuses on layout and visual design.</p>
+                        <div class="proj-links"><a href="#" target="_blank"></a><span class="proj-type">Web</span></div>
+                    </div>
+                </div>
+                <div class="proj-card" data-cat="fullstack">
+                    <div class="proj-img">
+                        <img src="https://aisyah-rizqi-najibah03.vercel.app/assets/img/project/pengaduanmasy.png"
+                            alt="Pengaduan Masyarakat" onerror="this.parentElement.classList.add('img-err')">
+                        <div class="proj-overlay"><a href="#" class="proj-link" target="_blank">Live Demo ↗</a></div>
+                        <span class="proj-num">07</span>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-tags"><span>Laravel</span><span>Bootstrap</span><span>MySQL</span></div>
+                        <h3>Pengaduan Masyarakat</h3>
+                        <p>A digital platform for public reports and complaints. Users can submit, track complaints, and
+                            get responses transparently.</p>
+                        <div class="proj-links"><a href="#" target="_blank"></a><span class="proj-type">Full
+                                Stack</span></div>
+                    </div>
+                </div>
+                <div class="proj-card" data-cat="web">
+                    <div class="proj-img">
+                        <img src="assets/image/signlearn.png" alt="Sign Learn AI"
+                            onerror="this.parentElement.classList.add('img-err')">
+                        <span class="proj-num">08</span>
+                    </div>
+                    <div class="proj-info">
+                        <div class="proj-tags"><span>Python</span><span>React</span><span>MediaPipe</span></div>
+                        <h3>Sign Learn AI</h3>
+                        <p>An AI-powered sign language learning platform using real-time hand gesture detection via
+                            webcam. Built with React and Python backend.</p>
+                        <div class="proj-links"><a href="#" target="_blank"></a><span class="proj-type">Web</span></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- CAROUSEL -->
+            <div class="proj-carousel-wrap" data-reveal="up">
+                <div class="proj-carousel">
+                    <div class="proj-track" id="projTrack"></div>
+                </div>
+                <div class="proj-carousel-nav">
+                    <button class="proj-nav-btn" id="projPrev" aria-label="Previous">&#8592;</button>
+                    <div class="proj-dots" id="projDots"></div>
+                    <button class="proj-nav-btn" id="projNext" aria-label="Next">&#8594;</button>
+                </div>
+            </div>
+
+            <div class="proj-more" data-reveal="up">
+                <a href="https://github.com/aisrizna183" target="_blank" class="btn-ghost">Visit GitHub ✦</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ============================
+     CERTIFICATES — HORIZONTAL SLIDER
+============================= -->
+    <div class="section-divider"></div>
+    <section class="certificates" id="certificates">
+        <div class="certs-ghost">Certified</div>
+        <div class="certs-inner">
+
+            <div class="section-header" data-reveal="up">
+                <div class="tag-pill">✦ PARTICIPATION ✦</div>
+                <h2 class="section-h2">My <em>Certificates</em></h2>
+                <p class="section-sub">Proof of my commitment to continuous learning and growth.</p>
+            </div>
+
+            <div class="cert-marquee-wrap" data-reveal="up">
+                <div class="cert-marquee-track" id="certTrack">
+
+                    <div class="cert-card" onclick="openCert('cert-ihc', this)">
+                        <div class="cert-img-wrap">
+                            <img src="assets/certificate/sertf-internship.jpeg" alt="IHC Certificate">
+                            <div class="cert-overlay"><span>view ✦</span></div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-tag">Internship</span>
+                            <p>Certificate of Appreciation — IHC PT Bakti Timah Medika</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card" onclick="openCert('cert-digitalskola', this)">
+                        <div class="cert-img-wrap">
+                            <img src="assets/certificate/vasosmed.png" alt="DigitalSkola Certificate">
+                            <div class="cert-overlay"><span>view ✦</span></div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-tag">Social Media</span>
+                            <p>Certificate of Attendance — Skola Talk #114 VA Social Media (DigitalSkola)</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card" onclick="openCert('cert-gdg', this)">
+                        <div class="cert-img-wrap">
+                            <img src="assets/certificate/gdg.png" alt="Robotic Certificate">
+                            <div class="cert-overlay"><span>view ✦</span></div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-tag">Tech Talk</span>
+                            <p>Certificate of Attendance — Integrating Embedded Systems (GDG)</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card" onclick="openCert('cert-sinaukoding', this)">
+                        <div class="cert-img-wrap">
+                            <img src="assets/certificate/sinau.png" alt="SinauCoding Certificate">
+                            <div class="cert-overlay"><span>view ✦</span></div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-tag">Webinar</span>
+                            <p>Webinar #22 Sinau Koding — Etika Ngoding di Era AI (Sep 2025)</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card" onclick="openCert('cert-bima', this)">
+                        <div class="cert-img-wrap">
+                            <img src="assets/certificate/bima.png" alt="AI Certificate">
+                            <div class="cert-overlay"><span>view ✦</span></div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-tag">Research</span>
+                            <p>Certificate of Achievement — Systematic Literature Review (Bima Nusantara)</p>
+                        </div>
+                    </div>
+
+                    <!-- Duplicate set for seamless loop -->
+                    <div class="cert-card" onclick="openCert('cert-ihc', this)">
+                        <div class="cert-img-wrap">
+                            <img src="assets/certificate/sertf-internship.jpeg" alt="IHC Certificate">
+                            <div class="cert-overlay"><span>view ✦</span></div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-tag">Internship</span>
+                            <p>Certificate of Appreciation — IHC PT Bakti Timah Medika</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card" onclick="openCert('cert-digitalskola', this)">
+                        <div class="cert-img-wrap">
+                            <img src="assets/certificate/vasosmed.png" alt="DigitalSkola Certificate">
+                            <div class="cert-overlay"><span>view ✦</span></div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-tag">Social Media</span>
+                            <p>Certificate of Attendance — Skola Talk #114 VA Social Media (DigitalSkola)</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card" onclick="openCert('cert-gdg', this)">
+                        <div class="cert-img-wrap">
+                            <img src="assets/certificate/gdg.png" alt="Robotic Certificate">
+                            <div class="cert-overlay"><span>view ✦</span></div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-tag">Tech Talk</span>
+                            <p>Certificate of Attendance — Integrating Embedded Systems (GDG)</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card" onclick="openCert('cert-sinaukoding', this)">
+                        <div class="cert-img-wrap">
+                            <div class="cert-placeholder">💻</div>
+                            <div class="cert-overlay"><span>view ✦</span></div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-tag">Webinar</span>
+                            <p>Webinar #22 Sinau Koding — Etika Ngoding di Era AI (Sep 2025)</p>
+                        </div>
+                    </div>
+
+                    <div class="cert-card" onclick="openCert('cert-bima', this)">
+                        <div class="cert-img-wrap">
+                            <img src="assets/certificate/bima.png" alt="AI Certificate">
+                            <div class="cert-overlay"><span>view ✦</span></div>
+                        </div>
+                        <div class="cert-info">
+                            <span class="cert-tag">Research</span>
+                            <p>Certificate of Achievement — Systematic Literature Review (Bima Nusantara)</p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================
+     CONTACT
+============================= -->
+    <div class="section-divider"></div>
+    <section class="contact" id="contact">
+        <div class="contact-ghost">Contact</div>
+        <div class="contact-inner">
+
+            <div class="contact-left" data-reveal="up">
+                <div class="tag-pill">✦ GET IN TOUCH ✦</div>
+                <h2 class="section-h2">Let's <em>Connect</em></h2>
+                <p class="contact-sub">
+                    Open for freelance, collaboration, or internship opportunities.<br>
+                    Pick your favorite way to reach me — I reply fast! ✦
+                </p>
+            </div>
+
+            <!-- Main CTA Cards -->
+            <div class="contact-cards" data-reveal="up">
+
+                <!-- WhatsApp — primary CTA -->
+                <a href="https://wa.me/628121649690" target="_blank" class="cta-card cta-wa">
+                    <div class="cta-card-bg"></div>
+                    <div class="cta-icon-wrap">
+                        <!-- Official WhatsApp logo SVG -->
+                        <svg width="36" height="36" viewBox="0 0 24 24" fill="currentColor"
+                            xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                        </svg>
+                    </div>
+                    <div class="cta-card-text">
+                        <span class="cta-label">Chat on WhatsApp</span>
+                        <p class="cta-value">Let's talk directly ✦</p>
+                        <span class="cta-hint">Usually replies within an hour</span>
+                    </div>
+                    <div class="cta-arrow">→</div>
+                </a>
+
+                <!-- Email -->
+                <a href="mailto:aisrizna183@gmail.com" class="cta-card cta-email">
+                    <div class="cta-card-bg"></div>
+                    <div class="cta-icon-wrap">
+                        <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="1.8">
+                            <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                            <polyline points="22,6 12,13 2,6" />
+                        </svg>
+                    </div>
+                    <div class="cta-card-text">
+                        <span class="cta-label">Send an Email</span>
+                        <p class="cta-value">aisrizna183@gmail.com</p>
+                        <span class="cta-hint">For project inquiries & collab</span>
+                    </div>
+                    <div class="cta-arrow">→</div>
+                </a>
+
+            </div>
+
+            <!-- Social Row -->
+            <div class="contact-social-row" data-reveal="up">
+                <span class="social-row-label">Also find me on</span>
+                <div class="social-brand-links">
+
+                    <!-- Instagram brand logo -->
+                    <a href="https://www.instagram.com/aisrizna_" target="_blank" class="brand-link brand-ig"
+                        title="Instagram">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                            <defs>
+                                <radialGradient id="ig-grad" cx="30%" cy="107%" r="150%">
+                                    <stop offset="0%" stop-color="#fdf497" />
+                                    <stop offset="5%" stop-color="#fdf497" />
+                                    <stop offset="45%" stop-color="#fd5949" />
+                                    <stop offset="60%" stop-color="#d6249f" />
+                                    <stop offset="90%" stop-color="#285AEB" />
+                                </radialGradient>
+                            </defs>
+                            <rect width="24" height="24" rx="6" fill="url(#ig-grad)" />
+                            <circle cx="12" cy="12" r="4" fill="none" stroke="#fff" stroke-width="1.8" />
+                            <circle cx="18" cy="6" r="1.2" fill="#fff" />
+                            <rect x="1.5" y="1.5" width="21" height="21" rx="5" fill="none" stroke="#fff"
+                                stroke-width="1.5" opacity="0.35" />
+                        </svg>
+                        <span>Instagram</span>
+                    </a>
+
+                    <!-- LinkedIn brand logo -->
+                    <a href="https://www.linkedin.com/in/aisyah-rizqi-najibah-b25540316" target="_blank"
+                        class="brand-link brand-li" title="LinkedIn">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                            <rect width="24" height="24" rx="4" fill="#0A66C2" />
+                            <path
+                                d="M7.2 9.6H5V18h2.2V9.6zM6.1 8.5a1.3 1.3 0 100-2.6 1.3 1.3 0 000 2.6zM19 13.3c0-2-1-3.7-3-3.7-1.2 0-2 .6-2.4 1.3V9.6H11.2V18h2.4v-4.5c0-1 .5-1.8 1.5-1.8s1.5.8 1.5 1.8V18H19v-4.7z"
+                                fill="white" />
+                        </svg>
+                        <span>LinkedIn</span>
+                    </a>
+
+                    <!-- GitHub -->
+                    <a href="https://github.com/aisrizna183" target="_blank" class="brand-link brand-gh" title="GitHub">
+                        <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
+                            <rect width="24" height="24" rx="4" fill="#24292e" />
+                            <path fill="white"
+                                d="M12 3C7.03 3 3 7.03 3 12c0 3.98 2.58 7.36 6.16 8.55.45.08.61-.2.61-.43v-1.5c-2.5.54-3.03-1.21-3.03-1.21-.41-1.04-1-1.32-1-1.32-.82-.56.06-.55.06-.55.9.06 1.38.93 1.38.93.8 1.37 2.1.97 2.62.74.08-.58.31-.97.57-1.2-2-.23-4.1-1-4.1-4.45 0-.98.35-1.79.93-2.42-.09-.23-.4-1.15.09-2.39 0 0 .76-.24 2.5.93A8.7 8.7 0 0112 7.8c.77 0 1.55.1 2.28.3 1.73-1.17 2.5-.93 2.5-.93.49 1.24.18 2.16.09 2.39.58.63.93 1.44.93 2.42 0 3.46-2.1 4.22-4.11 4.44.32.28.6.83.6 1.67v2.47c0 .24.16.52.62.43C18.42 19.36 21 15.98 21 12c0-4.97-4.03-9-9-9z" />
+                        </svg>
+                        <span>GitHub</span>
+                    </a>
+
+                </div>
+            </div>
+
+            <!-- Info strip -->
+            <div class="contact-info-strip" data-reveal="up">
+                <div class="info-chip">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                        <circle cx="12" cy="10" r="3" /></svg>
+                    Yogyakarta, Indonesia 🌺
+                </div>
+                <div class="info-chip">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <polyline points="12,6 12,12 16,14" /></svg>
+                    Replies within 24 hours
+                </div>
+                <div class="info-chip">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="10" />
+                        <path d="M12 8v4l3 3" /></svg>
+                    Open for Freelance & Internship
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- ============================
+     FOOTER
+============================= -->
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-brand">
+                <span class="footer-logo">ais <em>✦</em></span>
+                <p>crafting digital experiences with <em>clean code & soft aesthetics</em></p>
+            </div>
+            <div class="footer-nav">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#certificates">Certificates</a>
+                <a href="#contact">Contact</a>
+            </div>
+            <div class="footer-bottom">
+                <span>available for freelance ✦</span>
+                <span>© 2025 Aisyah Rizqi Najibah — all rights reserved</span>
+            </div>
+        </div>
+    </footer>
+
+    <!-- BACK TO TOP -->
+    <button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+            <path d="M18 15l-6-6-6 6" /></svg>
+    </button>
+
+    <!-- CV MODAL -->
+    <div class="cv-modal" id="cvModal">
+        <div class="cv-modal-header">
+            <h3>📄 CV — Aisyah Rizqi Najibah</h3>
+            <button onclick="closeCvModal()">✕</button>
+        </div>
+        <div class="cv-modal-body">
+            <iframe class="cv-preview-frame" src="assets/cv/cv-ais.pdf" title="CV Preview" id="cvFrame">
+                <p>Your browser doesn't support PDF preview. Please download it below.</p>
+            </iframe>
+        </div>
+        <div class="cv-modal-actions">
+            <a href="assets/cv/cv-ais.pdf" target="_blank" class="btn-ghost">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" />
+                    <circle cx="12" cy="12" r="3" /></svg>
+                Open Full Screen
+            </a>
+            <a href="assets/cv/cv-ais.pdf" download class="btn-primary">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" />
+                    <polyline points="7,10 12,15 17,10" />
+                    <line x1="12" y1="15" x2="12" y2="3" /></svg>
+                Download CV
+            </a>
+        </div>
+    </div>
+    <div class="modal-backdrop" id="modalBackdrop" onclick="closeCvModal()"></div>
+
+    <!-- CERTIFICATE LIGHTBOX -->
+    <div class="cert-lightbox" id="certLightbox">
+        <div class="cert-lightbox-inner">
+            <div class="cert-lb-header">
+                <h3 id="certLbTitle">Certificate</h3>
+                <button onclick="closeCert()">✕</button>
+            </div>
+            <div class="cert-lb-img" id="certLbContent"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
